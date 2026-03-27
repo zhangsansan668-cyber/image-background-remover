@@ -1,0 +1,5 @@
+{
+  "env": {
+    "REMOVE_BG_API_KEY": "@remove-bg-api-key"
+  }
+}
